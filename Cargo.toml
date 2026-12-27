@@ -5,7 +5,6 @@ edition = "2024"
 description = "Configurable request auditing for SVOD applications."
 license = "Apache-2.0"
 repository = "https://github.com/svod-platform/svod-plugin-audit"
-publish = false
 
 [lints.clippy]
 unwrap_used = "deny"

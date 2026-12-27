@@ -16,7 +16,7 @@ The audit plugin is a library that is embedded in an SVOD host. It is not a gene
 
 Version 0.1.0, compatible with kernel 0.4. The plugin requires the host's `Storage` port. PostgreSQL enables persistence; without a PostgreSQL pool, the audit middleware remains inactive and authorized API requests return 503.
 
-Check out the crate and its dependencies as sibling directories (the published source is the dependency; the crate declares `publish = false`):
+For source development, check out the crate and its dependencies as sibling directories:
 
 ```sh
 git clone https://github.com/svod-platform/svod-kernel.git
